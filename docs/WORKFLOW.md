@@ -1,5 +1,7 @@
 # WORKFLOW.md — The Agent-X-OS + Hermes Operating Contract
 
+<!-- pilot C verified: Codex CLI gpt-5.5 high can read and modify project files via OpenAI OAuth -->
+
 > This is the contract between you (the founder), Hermes (the orchestrator),
 > and the worker subagents (Hermes-self, Claude Code, Codex, fixer, status).
 > Read this once; refer back when designing cards or interpreting board state.
