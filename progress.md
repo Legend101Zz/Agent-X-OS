@@ -464,3 +464,9 @@ gets this right; the LLM-as-playbook doesn't.
 - `/tmp/agentx_discovery_dogfood/agentx_discovery_1782102614/default.json` — settled summary
 - MongoDB: `agentx_discovery_1782102614_default` instance + 21 journal events + 5 heap facts + 14-day watch entry
 - `docs/MANDATE_DISCOVERY_LIVE_RUN_QUALITY.md` — full v1→v2→v3 comparison report
+
+## Development log
+
+### 2026-06-25
+- Simplify the dogfood run so the narrow case stops going through the wide path.
+- Rework the candidate id anchor so the same input no longer produces two different results.
