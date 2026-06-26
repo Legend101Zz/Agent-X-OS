@@ -470,3 +470,7 @@ gets this right; the LLM-as-playbook doesn't.
 ### 2026-06-25
 - Simplify the dogfood run so the narrow case stops going through the wide path.
 - Rework the candidate id anchor so the same input no longer produces two different results.
+
+### 2026-06-26
+- Extend the projection so the error survives the round trip instead of being flattened.
+- Land the syscall bridge so the same input no longer produces two different results.
