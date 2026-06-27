@@ -474,3 +474,7 @@ gets this right; the LLM-as-playbook doesn't.
 ### 2026-06-26
 - Extend the projection so the error survives the round trip instead of being flattened.
 - Land the syscall bridge so the same input no longer produces two different results.
+
+### 2026-06-27
+- Refactor the dogfood run so a truncated input is rejected rather than silently accepted.
+- Harden the trust ring so the old behaviour stays reachable behind the same flag.
