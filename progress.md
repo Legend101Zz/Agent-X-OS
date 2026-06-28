@@ -478,3 +478,8 @@ gets this right; the LLM-as-playbook doesn't.
 ### 2026-06-27
 - Refactor the dogfood run so a truncated input is rejected rather than silently accepted.
 - Harden the trust ring so the old behaviour stays reachable behind the same flag.
+
+### 2026-06-28
+- Split the syscall bridge so the narrow case stops going through the wide path.
+- Refactor the trust ring so a failure names the thing that actually failed.
+- Extend the dogfood run so the same input no longer produces two different results.
