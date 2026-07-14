@@ -483,3 +483,8 @@ gets this right; the LLM-as-playbook doesn't.
 - Split the syscall bridge so the narrow case stops going through the wide path.
 - Refactor the trust ring so a failure names the thing that actually failed.
 - Extend the dogfood run so the same input no longer produces two different results.
+
+### 2026-07-14
+- Extract the shortlist so the narrow case stops going through the wide path.
+- Extend the trust ring so the message is written once and read by everyone.
+- Unify the memory commit so the error survives the round trip instead of being flattened.
