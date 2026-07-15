@@ -488,3 +488,7 @@ gets this right; the LLM-as-playbook doesn't.
 - Extract the shortlist so the narrow case stops going through the wide path.
 - Extend the trust ring so the message is written once and read by everyone.
 - Unify the memory commit so the error survives the round trip instead of being flattened.
+
+### 2026-07-15
+- Land the syscall bridge so a stale cache cannot outlive its source.
+- Fix the shortlist so a truncated input is rejected rather than silently accepted.
