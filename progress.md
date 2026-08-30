@@ -492,3 +492,8 @@ gets this right; the LLM-as-playbook doesn't.
 ### 2026-07-15
 - Land the syscall bridge so a stale cache cannot outlive its source.
 - Fix the shortlist so a truncated input is rejected rather than silently accepted.
+
+### 2026-08-30
+- Simplify the memory commit so a truncated input is rejected rather than silently accepted.
+- Extend the shortlist so the cost is paid once instead of once per page.
+- Instrument the projection so the same input no longer produces two different results.
