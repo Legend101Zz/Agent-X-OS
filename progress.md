@@ -497,3 +497,6 @@ gets this right; the LLM-as-playbook doesn't.
 - Simplify the memory commit so a truncated input is rejected rather than silently accepted.
 - Extend the shortlist so the cost is paid once instead of once per page.
 - Instrument the projection so the same input no longer produces two different results.
+
+### 2026-09-02
+- Tighten the dogfood run so a failure names the thing that actually failed.
