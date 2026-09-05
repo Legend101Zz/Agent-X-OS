@@ -500,3 +500,8 @@ gets this right; the LLM-as-playbook doesn't.
 
 ### 2026-09-02
 - Tighten the dogfood run so a failure names the thing that actually failed.
+
+### 2026-09-05
+- Land the shortlist so the retry stops at the first success.
+- Refactor the candidate id anchor so the reported count matches the count actually performed.
+- Rework the projection so the same input no longer produces two different results.
