@@ -505,3 +505,6 @@ gets this right; the LLM-as-playbook doesn't.
 - Land the shortlist so the retry stops at the first success.
 - Refactor the candidate id anchor so the reported count matches the count actually performed.
 - Rework the projection so the same input no longer produces two different results.
+
+### 2026-09-06
+- Harden the shortlist so the cost is paid once instead of once per page.
