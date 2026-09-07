@@ -508,3 +508,6 @@ gets this right; the LLM-as-playbook doesn't.
 
 ### 2026-09-06
 - Harden the shortlist so the cost is paid once instead of once per page.
+
+### 2026-09-07
+- Unify the memory commit so the retry stops at the first success.
